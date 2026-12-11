@@ -1,0 +1,133 @@
+{
+  "youtube": [
+    {
+      "name": "Gronkh",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "Steinwallen Uncut",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "Steinwallen",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "HandOfUncut",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "HandOfBlood",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "Terra X History",
+      "channelId": "",
+      "category": "Geschichte"
+    },
+    {
+      "name": "ZDFheute Nachrichten",
+      "channelId": "",
+      "category": "Politik"
+    },
+    {
+      "name": "Maurice Weber",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "tagesschau",
+      "channelId": "",
+      "category": "Politik"
+    },
+    {
+      "name": "HandOfTrash",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "2 Bored Guys",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "{ungeskriptet}",
+      "channelId": "",
+      "category": "Politik"
+    },
+    {
+      "name": "MrWissen2go",
+      "channelId": "",
+      "category": "Wissenschaft"
+    },
+    {
+      "name": "ARTEde",
+      "channelId": "",
+      "category": "Geschichte"
+    },
+    {
+      "name": "MadSeasonShow",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "GTWorld",
+      "channelId": "",
+      "category": "Rennsport"
+    },
+    {
+      "name": "MrWissen2go Geschichte",
+      "channelId": "",
+      "category": "Geschichte"
+    },
+    {
+      "name": "Dinge Erklärt – Kurzgesagt",
+      "channelId": "",
+      "category": "Wissenschaft"
+    },
+    {
+      "name": "GameStar",
+      "channelId": "",
+      "category": "Gaming"
+    },
+    {
+      "name": "Terra X Lesch & Co.",
+      "channelId": "",
+      "category": "Wissenschaft"
+    },
+    {
+      "name": "Terra X Nature",
+      "channelId": "",
+      "category": "Wissenschaft"
+    },
+    {
+      "name": "Die Maus",
+      "channelId": "",
+      "category": "Wissenschaft"
+    },
+    {
+      "name": "SWR Handwerkskunst",
+      "channelId": "",
+      "category": "Wissenschaft"
+    }
+  ],
+  "twitch": [
+    {
+      "name": "Gronkh",
+      "url": "https://www.twitch.tv/gronkh"
+    },
+    {
+      "name": "Steinwallen",
+      "url": "https://www.twitch.tv/steinwallen"
+    },
+    {
+      "name": "HandOfBlood",
+      "url": "https://www.twitch.tv/handofblood"
+    }
+  ]
+}
