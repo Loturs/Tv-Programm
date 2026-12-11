@@ -1,0 +1,48 @@
+{
+  "sources": {
+    "youtube": {
+      "mode": "daily RSS",
+      "status": "see data/updates.json",
+      "source": "YouTube Atom feeds"
+    },
+    "formula1": {
+      "mode": "daily",
+      "status": "error: FileNotFoundError",
+      "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+      "note": "previous calendar retained"
+    },
+    "dtm": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "wec": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "wrc": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "nls": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "winter": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "sport": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "tv": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    },
+    "twitch": {
+      "mode": "not automated",
+      "status": "no verified reusable free feed configured"
+    }
+  },
+  "lastRun": "2026-12-11T10:18:10.181479+00:00"
+}
