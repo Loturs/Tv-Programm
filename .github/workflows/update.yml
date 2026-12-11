@@ -1,30 +1,41 @@
 name: Taegliches TV-Planer-Datenupdate
+
 on:
   schedule:
     - cron: '31 5 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: tv-data-update
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Repository laden
+        uses: actions/checkout@v4
+      - name: Python einrichten
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Kostenlose Quellen abgleichen
         run: python daily_update.py
-      - name: Geaenderte Daten speichern
+      - name: Vorhandene Daten sichern und aktualisieren
+        shell: bash
         run: |
-          if ! git diff --quiet -- data/updates.json data/racing.json data/source_status.json data/discovery.json; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add data/updates.json data/racing.json data/source_status.json data/discovery.json
-            git commit -m 'Taeglicher Datenabgleich'
-            git pull --rebase origin main
-            git push origin HEAD:main
+          set -e
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p data
+          git add -A -- data/
+          if git diff --cached --quiet; then
+            echo 'Keine geaenderten Daten vorhanden.'
+            exit 0
           fi
+          git commit -m 'Taeglicher Datenabgleich'
+          git pull --rebase origin main
+          git push origin HEAD:main
