@@ -1,0 +1,31 @@
+ROMANS TV-PLANER – TAEGLICHE KOSTENLOSE RECHERCHE
+=================================================
+Dieses Paket ersetzt das vorige FINAL-Paket. Es enthaelt dessen Daten
+und ergaenzt einen taeglichen Google-News-RSS-Recherchelauf.
+
+1. ZIP entpacken.
+2. Im GitHub-Repository Loturs/Tv-Programm Dateien hochladen/ersetzen:
+   Hauptordner: index.html, channels.json, update.py, daily_update.py, discover.py
+   Ordner data: racing.json, source_status.json, discovery.json
+   Ordner .github/workflows: update.yml
+3. Vorhandene data/updates.json und data/season.json NICHT ersetzen.
+4. Auf GitHub Commit changes.
+5. Unter Actions den Workflow "Taegliches TV-Planer-Datenupdate"
+   einmal manuell mit Run workflow starten.
+6. Nach gruenem Durchlauf die Webseite neu laden.
+7. Unter "Recherche" die gefundenen Hinweise ansehen.
+
+Automatisch einmal taeglich:
+- YouTube RSS fuer verifizierte Kanaele.
+- Formel-1-Daten aus CC0-Kalender.
+- Google-News-RSS-Suchhinweise zu TV, Sport, Rennsport, Wintersport,
+  Twitch und frei verwendbaren Datenquellen.
+
+WICHTIG: Google News liefert Nachrichten- und Suchhinweise, KEIN
+vollstaendiges Fernsehprogramm. Die Rechercheeintraege sind klar als
+unverifiziert markiert. Andere Kategorien werden dadurch nicht zu
+verifizierten Live-Programmdaten. Auch Google News kann ausfallen oder
+Ergebnisse auslassen. Die Recherche wird nicht als Sendetermin ausgegeben.
+Keine kostenpflichtige Such-API und kein Scraping von Google-Suchergebnisseiten.
+
+Seite: https://loturs.github.io/Tv-Programm/
