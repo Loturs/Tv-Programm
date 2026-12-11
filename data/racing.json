@@ -1,11 +1,38 @@
 [
   {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-01-21",
+    "end": "2027-01-24",
+    "title": "Rallye Monte-Carlo",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-02-18",
+    "end": "2027-02-21",
+    "title": "Rallye Schweden",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
     "series": "Formel 1",
     "group": "Formel-Rennsport",
     "start": "2027-03-12",
     "end": "2027-03-14",
-    "title": "Grand Prix Bahrain",
-    "source": "https://www.formula1.com/en/racing/2027",
+    "title": "Bahrain Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-03-18",
+    "end": "2027-03-21",
+    "title": "Rallye Kenia",
+    "source": "https://www.wrc.com/en/calendar",
     "access": "unbekannt"
   },
   {
@@ -13,279 +40,18 @@
     "group": "Formel-Rennsport",
     "start": "2027-03-19",
     "end": "2027-03-21",
-    "title": "Grand Prix Saudi-Arabien",
-    "source": "https://www.formula1.com/en/racing/2027",
+    "title": "Saudi Arabian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
     "access": "unbekannt"
   },
   {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-04-02",
-    "end": "2027-04-04",
-    "title": "Grand Prix Australien",
-    "source": "https://www.formula1.com/en/racing/2027",
+    "series": "NLS",
+    "group": "Langstrecke",
+    "start": "2027-03-20",
+    "end": "2027-03-20",
+    "title": "NLS Lauf 1",
+    "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
     "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-04-09",
-    "end": "2027-04-11",
-    "title": "Grand Prix Japan",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-04-16",
-    "end": "2027-04-18",
-    "title": "Grand Prix China",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-04-30",
-    "end": "2027-05-02",
-    "title": "Grand Prix Miami",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-05-21",
-    "end": "2027-05-23",
-    "title": "Grand Prix Kanada",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-06-04",
-    "end": "2027-06-06",
-    "title": "Grand Prix Monaco",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-06-18",
-    "end": "2027-06-20",
-    "title": "Grand Prix Portugal",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-07-02",
-    "end": "2027-07-04",
-    "title": "Grand Prix Großbritannien",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-07-09",
-    "end": "2027-07-11",
-    "title": "Grand Prix Österreich",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-07-23",
-    "end": "2027-07-25",
-    "title": "Grand Prix Belgien",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-07-30",
-    "end": "2027-08-01",
-    "title": "Grand Prix Ungarn",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-09-03",
-    "end": "2027-09-05",
-    "title": "Grand Prix Italien",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-09-10",
-    "end": "2027-09-12",
-    "title": "Grand Prix Spanien",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-09-24",
-    "end": "2027-09-26",
-    "title": "Grand Prix Aserbaidschan",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-10-01",
-    "end": "2027-10-03",
-    "title": "Grand Prix Türkei",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-10-08",
-    "end": "2027-10-10",
-    "title": "Grand Prix Singapur",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-10-22",
-    "end": "2027-10-24",
-    "title": "Grand Prix USA",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-10-29",
-    "end": "2027-10-31",
-    "title": "Grand Prix Mexiko",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-11-05",
-    "end": "2027-11-07",
-    "title": "Grand Prix Brasilien",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-11-18",
-    "end": "2027-11-20",
-    "title": "Grand Prix Las Vegas",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-12-03",
-    "end": "2027-12-05",
-    "title": "Grand Prix Katar",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "Formel 1",
-    "group": "Formel-Rennsport",
-    "start": "2027-12-10",
-    "end": "2027-12-12",
-    "title": "Grand Prix Abu Dhabi",
-    "source": "https://www.formula1.com/en/racing/2027",
-    "access": "unbekannt"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-04-23",
-    "end": "2027-04-25",
-    "title": "Red Bull Ring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-05-07",
-    "end": "2027-05-09",
-    "title": "Oschersleben",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-06-18",
-    "end": "2027-06-20",
-    "title": "Lausitzring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-07-02",
-    "end": "2027-07-04",
-    "title": "Norisring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-08-06",
-    "end": "2027-08-08",
-    "title": "Zandvoort",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-08-20",
-    "end": "2027-08-22",
-    "title": "Nürburgring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-09-24",
-    "end": "2027-09-26",
-    "title": "Sachsenring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
-  },
-  {
-    "series": "DTM",
-    "group": "Tourenwagen & GT",
-    "start": "2027-10-08",
-    "end": "2027-10-10",
-    "title": "Hockenheimring",
-    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
-    "access": "kostenlos: ProSieben (Rennen)"
   },
   {
     "series": "WEC",
@@ -294,6 +60,33 @@
     "end": "2027-03-27",
     "title": "Qatar 1812 km",
     "source": "https://www.fiawec.com/",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-04-02",
+    "end": "2027-04-04",
+    "title": "Australian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-04-08",
+    "end": "2027-04-11",
+    "title": "Rallye Kroatien",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-04-09",
+    "end": "2027-04-11",
+    "title": "Japanese Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
     "access": "unbekannt"
   },
   {
@@ -306,65 +99,38 @@
     "access": "unbekannt"
   },
   {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-04-16",
+    "end": "2027-04-18",
+    "title": "Chinese Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "NLS",
+    "group": "Langstrecke",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "title": "NLS Lauf 2",
+    "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-04-23",
+    "end": "2027-04-25",
+    "title": "Red Bull Ring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
     "series": "WEC",
     "group": "Langstrecke",
     "start": "2027-04-23",
     "end": "2027-04-25",
     "title": "6h Silverstone",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-05-13",
-    "end": "2027-05-15",
-    "title": "6h Spa",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-06-09",
-    "end": "2027-06-13",
-    "title": "24h Le Mans",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-07-09",
-    "end": "2027-07-11",
-    "title": "6h São Paulo",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-09-10",
-    "end": "2027-09-12",
-    "title": "Lone Star Le Mans",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-09-24",
-    "end": "2027-09-26",
-    "title": "6h Fuji",
-    "source": "https://www.fiawec.com/",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WEC",
-    "group": "Langstrecke",
-    "start": "2027-11-04",
-    "end": "2027-11-06",
-    "title": "8h Bahrain",
     "source": "https://www.fiawec.com/",
     "access": "unbekannt"
   },
@@ -378,6 +144,51 @@
     "access": "unbekannt"
   },
   {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-04-30",
+    "end": "2027-05-02",
+    "title": "Miami Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-05-06",
+    "end": "2027-05-09",
+    "title": "Rallye Kanaren",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "title": "Oschersleben",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "WEC",
+    "group": "Langstrecke",
+    "start": "2027-05-13",
+    "end": "2027-05-15",
+    "title": "6h Spa",
+    "source": "https://www.fiawec.com/",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-05-21",
+    "end": "2027-05-23",
+    "title": "Canadian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
     "series": "24h Nürburgring",
     "group": "Langstrecke",
     "start": "2027-05-27",
@@ -387,21 +198,75 @@
     "access": "unbekannt"
   },
   {
-    "series": "NLS",
-    "group": "Langstrecke",
-    "start": "2027-03-20",
-    "end": "2027-03-20",
-    "title": "NLS Lauf 1",
-    "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-06-03",
+    "end": "2027-06-06",
+    "title": "Rallye Japan",
+    "source": "https://www.wrc.com/en/calendar",
     "access": "unbekannt"
   },
   {
-    "series": "NLS",
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-06-04",
+    "end": "2027-06-06",
+    "title": "Monaco Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WEC",
     "group": "Langstrecke",
-    "start": "2027-04-17",
-    "end": "2027-04-17",
-    "title": "NLS Lauf 2",
-    "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
+    "start": "2027-06-09",
+    "end": "2027-06-13",
+    "title": "24h Le Mans",
+    "source": "https://www.fiawec.com/",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-06-18",
+    "end": "2027-06-20",
+    "title": "Lausitzring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-06-18",
+    "end": "2027-06-20",
+    "title": "Portuguese Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-06-24",
+    "end": "2027-06-27",
+    "title": "Rallye Griechenland",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-07-02",
+    "end": "2027-07-04",
+    "title": "Norisring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-07-02",
+    "end": "2027-07-04",
+    "title": "British Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
     "access": "unbekannt"
   },
   {
@@ -414,12 +279,129 @@
     "access": "unbekannt"
   },
   {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-07-08",
+    "end": "2027-07-11",
+    "title": "Rallye Italien",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "title": "Austrian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WEC",
+    "group": "Langstrecke",
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "title": "6h São Paulo",
+    "source": "https://www.fiawec.com/",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-07-22",
+    "end": "2027-07-25",
+    "title": "Rallye Estland",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-07-23",
+    "end": "2027-07-25",
+    "title": "Belgian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-07-29",
+    "end": "2027-08-01",
+    "title": "Rallye Finnland",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-07-30",
+    "end": "2027-08-01",
+    "title": "Hungarian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-08-06",
+    "end": "2027-08-08",
+    "title": "Zandvoort",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
     "series": "NLS",
     "group": "Langstrecke",
     "start": "2027-08-07",
     "end": "2027-08-07",
     "title": "NLS Lauf 4",
     "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-08-20",
+    "end": "2027-08-22",
+    "title": "Nürburgring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-08-26",
+    "end": "2027-08-29",
+    "title": "Rallye USA",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-09-03",
+    "end": "2027-09-05",
+    "title": "Italian Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-09-10",
+    "end": "2027-09-12",
+    "title": "Spanish Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WEC",
+    "group": "Langstrecke",
+    "start": "2027-09-10",
+    "end": "2027-09-12",
+    "title": "Lone Star Le Mans",
+    "source": "https://www.fiawec.com/",
     "access": "unbekannt"
   },
   {
@@ -441,12 +423,75 @@
     "access": "unbekannt"
   },
   {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "title": "Sachsenring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "title": "Azerbaijan Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WEC",
+    "group": "Langstrecke",
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "title": "6h Fuji",
+    "source": "https://www.fiawec.com/",
+    "access": "unbekannt"
+  },
+  {
     "series": "NLS",
     "group": "Langstrecke",
     "start": "2027-09-25",
     "end": "2027-09-25",
     "title": "NLS Lauf 7",
     "source": "https://nuerburgring.de/news/tickets-fuer-die-nls-saison-2027-ab-sofort-erhaeltlich",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WRC",
+    "group": "Rallye",
+    "start": "2027-09-30",
+    "end": "2027-10-03",
+    "title": "Rallye Schottland",
+    "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-10-01",
+    "end": "2027-10-03",
+    "title": "Turkish Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "DTM",
+    "group": "Tourenwagen & GT",
+    "start": "2027-10-08",
+    "end": "2027-10-10",
+    "title": "Hockenheimring",
+    "source": "https://www.dtm.com/de/news/DTM-2027-Alpen-Auftakt-Stadtspektakel-und-Nordsee-Action",
+    "access": "kostenlos: ProSieben (Rennen)"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-10-08",
+    "end": "2027-10-10",
+    "title": "Singapore Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
     "access": "unbekannt"
   },
   {
@@ -461,118 +506,37 @@
   {
     "series": "WRC",
     "group": "Rallye",
-    "start": "2027-01-21",
-    "end": "2027-01-24",
-    "title": "Rallye Monte-Carlo",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-02-18",
-    "end": "2027-02-21",
-    "title": "Rallye Schweden",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-03-18",
-    "end": "2027-03-21",
-    "title": "Rallye Kenia",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-04-08",
-    "end": "2027-04-11",
-    "title": "Rallye Kroatien",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-05-06",
-    "end": "2027-05-09",
-    "title": "Rallye Kanaren",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-06-03",
-    "end": "2027-06-06",
-    "title": "Rallye Japan",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-06-24",
-    "end": "2027-06-27",
-    "title": "Rallye Griechenland",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-07-08",
-    "end": "2027-07-11",
-    "title": "Rallye Italien",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-07-22",
-    "end": "2027-07-25",
-    "title": "Rallye Estland",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-07-29",
-    "end": "2027-08-01",
-    "title": "Rallye Finnland",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-08-26",
-    "end": "2027-08-29",
-    "title": "Rallye USA",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
-    "start": "2027-09-30",
-    "end": "2027-10-03",
-    "title": "Rallye Schottland",
-    "source": "https://www.wrc.com/en/calendar",
-    "access": "unbekannt"
-  },
-  {
-    "series": "WRC",
-    "group": "Rallye",
     "start": "2027-10-21",
     "end": "2027-10-24",
     "title": "Rallye Paraguay",
     "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-10-22",
+    "end": "2027-10-24",
+    "title": "United States Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-10-29",
+    "end": "2027-10-31",
+    "title": "Mexico City Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "WEC",
+    "group": "Langstrecke",
+    "start": "2027-11-04",
+    "end": "2027-11-06",
+    "title": "8h Bahrain",
+    "source": "https://www.fiawec.com/",
     "access": "unbekannt"
   },
   {
@@ -585,12 +549,48 @@
     "access": "unbekannt"
   },
   {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-11-05",
+    "end": "2027-11-07",
+    "title": "São Paulo Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-11-18",
+    "end": "2027-11-20",
+    "title": "Las Vegas Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
     "series": "WRC",
     "group": "Rallye",
     "start": "2027-11-24",
     "end": "2027-11-27",
     "title": "Rallye Saudi-Arabien",
     "source": "https://www.wrc.com/en/calendar",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-12-03",
+    "end": "2027-12-05",
+    "title": "Qatar Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
+    "access": "unbekannt"
+  },
+  {
+    "series": "Formel 1",
+    "group": "Formel-Rennsport",
+    "start": "2027-12-10",
+    "end": "2027-12-12",
+    "title": "Abu Dhabi Grand Prix",
+    "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
     "access": "unbekannt"
   }
 ]

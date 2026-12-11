@@ -7,9 +7,11 @@
     },
     "formula1": {
       "mode": "daily",
-      "status": "error: FileNotFoundError",
+      "status": "ok",
+      "updatedAt": "2026-12-11T10:28:17.537951+00:00",
+      "events": 24,
       "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",
-      "note": "previous calendar retained"
+      "license": "CC0-1.0"
     },
     "dtm": {
       "mode": "not automated",
@@ -44,5 +46,5 @@
       "status": "no verified reusable free feed configured"
     }
   },
-  "lastRun": "2026-12-11T10:18:10.181479+00:00"
+  "lastRun": "2026-12-11T10:28:17.537951+00:00"
 }
