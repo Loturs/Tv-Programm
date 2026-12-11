@@ -1,1 +1,6 @@
-{"lastRun":null,"formula1":"not run","youtube":"not run","discovery":"not run"}
+{
+  "lastRun": "2026-12-11T11:47:57.485610+00:00",
+  "formula1": "ok 24",
+  "youtube": "see updates.json",
+  "discovery": "see discovery.json"
+}
