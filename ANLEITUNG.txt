@@ -1,0 +1,27 @@
+ROMANS TV-PLANER – MEHRFACHE ERINNERUNGEN
+=======================================
+
+Diese Ergänzung speichert dauerhafte Interessen (z.B. alle Steinwallen-
+Livestreams oder alle Wintersport-Liveübertragungen) und mehrere
+Erinnerungszeitpunkte (Minuten, Stunden, Tage) lokal im Browser.
+
+GITHUB-ANLEITUNG:
+1. Repository https://github.com/Loturs/Tv-Programm öffnen.
+2. Im Hauptverzeichnis "Add file" > "Upload files" auswählen.
+3. Nur reminder-settings.js hochladen und "Commit changes" klicken.
+4. index.html öffnen und über das Stiftsymbol bearbeiten.
+5. Direkt VOR der letzten schließenden </body>-Zeile einfügen:
+   <script src="reminder-settings.js" defer></script>
+6. "Commit changes" klicken.
+7. Webseite https://loturs.github.io/Tv-Programm/ neu laden.
+8. Im neuen Abschnitt Interessen und mehrere Vorlaufzeiten auswählen,
+   auf "Einstellungen speichern" klicken.
+
+WICHTIG:
+- Diese Version speichert die Regeln lokal und ist die UI-Vorbereitung.
+- Es werden NOCH KEINE echten Push-Nachrichten bei geschlossener App
+  versendet. Dafür fehlen Cloudflare-Worker, sichere Abo-Speicherung,
+  VAPID-Schlüssel und die Verbindung zu echten terminierten Live-Events.
+- Ohne bestätigte Startzeit ist eine Erinnerung nicht möglich.
+- Die Datenaktualisierung und die bisherigen Dateien bleiben unverändert.
+- Keine kostenpflichtigen Dienste erforderlich für diese Erweiterung.

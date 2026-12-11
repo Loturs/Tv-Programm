@@ -1,0 +1,41 @@
+ROMANS TV-PLANER – KOMPLETTPAKET
+================================
+Webseite: https://loturs.github.io/Tv-Programm/
+Repository: https://github.com/Loturs/Tv-Programm
+
+WICHTIG: ZUERST SICHERN!
+Auf GitHub: Code > Download ZIP. Damit den bisherigen Stand lokal sichern.
+
+ERSETZEN:
+1. Dieses Paket entpacken.
+2. Im GitHub-Repository folgende Dateien ersetzen bzw. hochladen:
+   Hauptverzeichnis: index.html, channels.json, update.py, discover.py,
+   daily_update.py, reminder-settings.js, manifest.webmanifest, sw.js
+   .github/workflows/update.yml (Workflow-Datei im Editor ersetzen)
+3. Ordner data: NICHT blind überschreiben! Die bestehenden Dateien
+   season.json, racing.json, updates.json, discovery.json und
+   source_status.json behalten. Sie enthalten deinen aktuellen Datenstand.
+   Die im Paket enthaltenen JSON-Dateien sind nur LEERE/REDUZIERTE
+   Startvorlagen für ein völlig neues Repository.
+4. Auf GitHub Commit changes.
+5. Webseite nach Pages-Deployment mit Strg+F5 neu laden.
+6. Kalender (Tag/Woche/Monat/Jahr/Liste) und die Erinnerungsregeln testen.
+7. Actions > Taegliches TV-Planer-Datenupdate > Run workflow.
+
+FUNKTIONSUMFANG:
+- Gesamte HTML-Oberfläche, Kategorien, Gaming-Filter, Kalenderansichten,
+  Favoriten, dauerhafte Interessen und mehrere Erinnerungszeiten.
+- Einmal täglicher kostenloser RSS-/Recherche-/F1-Datenabgleich.
+- Fehlende einzelne Datenquellen blockieren die übrige Oberfläche nicht.
+
+NOCH NICHT FERTIG:
+- Echte Push-Zustellung auf Android bei geschlossener App: Hierfür
+  fehlen ein Push-Backend, VAPID-Schlüssel, sichere Speicherung und
+  Abgleich mit echten Startzeiten. Die Erinnerungseinstellungen werden
+  derzeit nur lokal gespeichert.
+- TV-EPG, Twitch-Live-Status, vollständige Renn- und Wintersport-TV-Zeiten
+  sind noch nicht als geprüfte automatische Datenquellen integriert.
+- Die Datenvorlagen im Paket sind kein aktuelles Live-Programm.
+
+Bitte keine alten Pakete mehr mischen. Die Webseite ist erst nach
+Upload und Browserprüfung aktualisiert, nicht bereits durch den Download.
