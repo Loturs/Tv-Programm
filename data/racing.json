@@ -169,7 +169,7 @@
   },
   {
     "series": "Formel 1",
-    "start": "2027-11-18",
+    "start": "2027-11-19",
     "end": "2027-11-21",
     "title": "Las Vegas Grand Prix",
     "source": "https://raw.githubusercontent.com/open-sports-data/formula1/main/json/2027.json",

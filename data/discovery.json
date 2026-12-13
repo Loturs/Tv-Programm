@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-12T20:58:24.197748+00:00",
+  "updatedAt": "2026-12-13T20:14:57.799212+00:00",
   "items": [
+    {
+      "category": "TV",
+      "title": "Was läuft heute Abend im Fernsehen? TV-Programm um 20.15 Uhr (Sonntag, 13.12.2026) - RND.de",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEEwam5rQTBiaWlXSE1hQ3VXQl9UWmhjLWlkWV81SFBwOW56MklnbXJlYWFmTkl3cTdrdzByQ1VFcVMzR3JkNldiNk5fbFVVdkFLd0x2bUFnQ1lqZzVGRERuSzI3V3FEdkVua0tSX2ZIQ0lUdkRaM1FpVXBwX2tSTkhkcHVoUmZNTmxiWlhReWtWSFBKaTNJeTd2VDNpdXlkc2pOWjFCTldvSzJ6YjRfRDMzN0ttSFF3NklKak9icnM4WXFVQnVnRWh0emNkRlJQX3Bz?oc=5",
+      "published": "Sun, 13 Dec 2026 20:04:00 GMT"
+    },
     {
       "category": "TV",
       "title": "Aus aktuellem Anlass: ARD, ZDF & RTL ändern heute das Programm - Teltarif",
@@ -15,15 +21,9 @@
     },
     {
       "category": "TV",
-      "title": "Was läuft heute Abend im Fernsehen? TV-Programm um 20.15 Uhr (Freitag, 11.12.2026) - RND.de",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHFZVmt4M1BaMTgwRTFfdkFPbnlwei1EbEpGR3V5SXZhWk9UaVRLTDVpOHBpeVhXMXRwUHY1eW5mbU9OS0steW1YUmNiNWhHdzZGVUxyTGQ5RVk1d29VeXZTNlU5emJqT1lPOTJIeW1QNkFoYlpTbmloU0huN0FoVnBHM1U0MWRnbnVWajhqaDhsbFBVUHJPQURhRkx2cENyUVkxeFRYaUlPcmlqa1NPckllZmM0X3NKZ0ZFTDBYT2VxRHc0akxGOFdXaUxtY2M0Vk5v?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "DFB-Pokal heute live: ARD, ZDF, RTL oder nur Sky für BVB, Leverkusen und Lautern? - SPOX",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQeXdhVHZFQ19wOGJia1hyYVYyaUhGc2VYWW83QXg4ZjFTb0REeXlHZWVhTVNPU0Y1WGZqR0tiVGJRYng2SG8ydWtGcWlnbHh0TndwWVMtSUJCVkpuUk1NY0hKZjVOVlNBYnN1R3dvVVJ3SkNDMkxkU1FULXJ4SnNIMmtXS1lTMHh5SmhDaFRyVUstU1dYcDNGWklZRDFQXzZCOU56MGRDcEVZQUF1eE9QaGpxbG8wOGVuTmtKNk9EWlJTQzF5OEFPb1pQZEpFQ3dCUk9ZZ3pkOUJnazB6MWZ1MDlXdDlTdzJEU1pKMWhWeXUzYWVlZktqUG9ZRlBWOXh3YXlNY2Fzcm5BRHRncXJ0U0pETzFYeUwyc3BjZnQzTGVPYTZJQkx4ZzhpZjVyQjdUekdMVG10cVdFVDQ0M2FkbkVPVlpjbkljbHRBdGRZV1ZQcFBtS1NzV3ZWcTBacEJFTFhNVC1SNTlSbVhjcmNIZVRGTDZJcmtBUHpB?oc=5",
-      "published": "Wed, 02 Dec 2026 07:00:00 GMT"
+      "title": "Massive Programmänderungen heute Abend: Was ändert sich bei ARD, RTL und Co.? - TV Movie",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUh2OWNuX3NJQWRMQlNfVDByX2R5QnU4MTFVMmt1SGV0dkdYSm1NNWx5ZUdGNnU5b2U1RTN5MjU5X25CNEQ0WWpPc2Q2MFF3QmRIb0ZyZzBTbUpKaVJKTVZtVnVlZF9XeTZIWnJPeFZTSWdyWGY0RWVXYmNTWllsa1RldUtvNDFTNUJmYmlNMnMxNm50UVZfVDdtaUhWQXVKbnNHcV9uYU9xUjY1bzJz?oc=5",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT"
     },
     {
       "category": "TV",
@@ -33,9 +33,9 @@
     },
     {
       "category": "TV",
-      "title": "Massive Programmänderungen heute Abend: Was ändert sich bei ARD, RTL und Co.? - TV Movie",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUh2OWNuX3NJQWRMQlNfVDByX2R5QnU4MTFVMmt1SGV0dkdYSm1NNWx5ZUdGNnU5b2U1RTN5MjU5X25CNEQ0WWpPc2Q2MFF3QmRIb0ZyZzBTbUpKaVJKTVZtVnVlZF9XeTZIWnJPeFZTSWdyWGY0RWVXYmNTWllsa1RldUtvNDFTNUJmYmlNMnMxNm50UVZfVDdtaUhWQXVKbnNHcV9uYU9xUjY1bzJz?oc=5",
-      "published": "Mon, 07 Sep 2026 07:00:00 GMT"
+      "title": "DFB-Pokal heute live: ARD, ZDF, RTL oder nur Sky für FC Bayern, VfB Stuttgart und Gladbach? - SPOX",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQSkxSazRFcFNZLTQtcHJta2dXc2drRTFTZ3Nral85RC1jeGJZRlZpSlpoSWFMcmlabS12ZTBVMkZlYl93aTBoLWlqQmJZQkVZOVRmYmFkakE3QkZRWWhWOExYeGx5S3BYaVpPeTRON08zekZZV3RjOTlqa2toMnNJdW5NVFBEN0NtWFFMNHJYUFR4aVNYaVBHMGRWdnEyR2MyTDNsX2pmWTJXNWZHTGRNbXhWYW10UFo3Z1BxXzFGRmJySEVHLTZzM01GNW5jRTVNdHVzMnAwaEN3Nm5HLTlLY3VhTWkyNk5jeXpXRjN0b2dGOHlrbnR3VUpaUGFKcENJY1EzZnN3bUxEQXY4X0VnT2U3MHdUeEkySEI2TVBySi1vQUVvOUhsdnZ1eDJwUzgzWFBkTzJrZG5IWEV6dlRsQWl0NWllSGhDaVR6YktVSUNicHpmclJfNExERENNay00WncwQjM5UXVBX2FEU2NBSw?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "TV",
@@ -45,45 +45,45 @@
     },
     {
       "category": "TV",
-      "title": "DFB-Pokal heute live: Wer überträgt das Achtelfinale im Free-TV und Stream? - swp.de",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGhHUjk4b1QxTUFwMDFrT3RveVI2ZkwyUFVXM1F4cmdQQllOcGQ5U3hKR3B2djd6RWd2XzZZbXc4SVVfLUNYbVZua05NUXVEWFY4TGlsSWpiYWRWdm5JS3hZZnBsUGNzQ2tWUmxyNW9jc09jU25YNU9RYm5zU3ZuMTY5RFFKUTZJY0FFMlJELXMxRjkxcHlDSEFSVS1xaGZJNjV4NmdTaG5PWk8tVkNHbkRDUFNnMHgySzVKNmRBVm1XQQ?oc=5",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "Sport",
-      "title": "Läuft Ski alpin heute live im Free-TV? - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbGNzTUdQSDl6X1ZrNzBYbVVNRHhsdHF4YXNCaXh5VDFIamRLbEh5TTAxdTZJTTJaN1lxdjE1ZWtQM29fX0J0dTVTa052eS1xX3kySjNQYXdvV3NsVVM3LWtnY3hIdnlDNlRfaWRIRHh5SnkxUXZIMmNNSnlqTkVvWkVTZ3pfOGkzcVpPUTAzSXVWRzltdTRZTGxSYldaWG56ekwzVlJyOXRBaUlzNUFtV3NvVUZ1N1dvcWZhblJpOFdWVEVrd2FRbWNCU3Z2WGVNY2tVRW9JVkpkTDZLa25zd3B1N0g3clE0b0hNMjIwWXJ0MFc3Njdr?oc=5",
-      "published": "Sat, 12 Dec 2026 07:11:43 GMT"
-    },
-    {
-      "category": "Sport",
-      "title": "Diese Spiele werden heute live im Free-TV oder Stream übertragen - Sportbuzzer",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMG9abjZjb0J0dnVWbmpoU1NHQlZzRTh5UjZBdE9VVHFOVEhZdEVtY29ZQkhnWFlLX2JCamljNDBUN01MVXh6eTdINXNtM0FBM3pPeG9wM2JYU1NxSFhCOXpmd2NpWHA2dmpXdlp5Z2U0YnhKRnRIRGtweER0dVlnMHgwb3ZDQWdWaVRCV1ZIMnJRS2dOc2pRb2lBa2N4c1JrMFFEbUdSMHhKZmhuMWdnOWlEUDhQMFFPOEM4U2tVR2tJT3NkZFI5ZWJwei0tdHBjdlZES0ZNOXpJTmdNSk9MTDF3?oc=5",
-      "published": "Sat, 12 Dec 2026 09:22:42 GMT"
-    },
-    {
-      "category": "Sport",
-      "title": "Nur Sky oder auch Free-TV für Dynamo Dresden vs. Energie Cottbus? Fußball in der 2. Bundesliga heute live sehen - SPOX",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVzJLUFR0UGlabnBoNjVhY1p6eTRMWDlyM0tGOHl0XzJZWXY0a2FkMUQ5Ylk1Z3k0T2VwME9WajlmNVFhbmhuYUc4MVg2THlVbDRlSlhsQXZDc0ZqWk9RS205cnNKM0Nid3hrQmFIbHJZRWRIN2R4WUFtUlhQLS02Z1pzV3A4ZlctZVpZeEY5eVlIcnpNQUJRYjlOWnhrUGU2eUVSTXpKNVJkNnVnUmdqODlHeGtqSkJ5M0JDX2pCYVV0ZHMyZV95ZnpsdHFHWGpncDNOWXNjU1p6aHhnOXFWSmJKWXVsZHdlanY3X1BEWjlaWWhla24wX2ZZdERVWDJ4c1kwUmZoelVfU3FjQWd0QTdQY0xRY0wzSGZMcTNqakJ6X1BxcTlfTGxkUVo5NU1MTEdKSkpEQ28?oc=5",
-      "published": "Sat, 12 Dec 2026 17:30:00 GMT"
+      "title": "DFB Pokal heute live sehen: ARD, ZDF oder RTL für FC Bayern vs. Hertha BSC? | Goal.com Deutschland - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQcndlS1oyR1pRMzExT3dOZDVNazVmNE52R1BMWTJMLTFWQWxSbFBzNXNXRk5xRVBKaVExQnFiZXRsN3FkakQzUlZLTjduS0VfNWtxRzBXWVAxYmlhN1diUXI4aUFvTzdoQlJ0TWpPNEJtcklqSWE3RDVhLV83RFRLTnJnS1VkZ0F3bWNYMWFGY2YxclRVQmRtUzJiN0RIbXhFcTFmbGpkbnZFNGVIa192N1RCczllS05zbExoMHlfdklzQmRzcHFVVkJ2S3BIbThuOHBMTkRqTElUajV0VUw2ZE1TMDh5aEZodWVJLWZSZngyLWRnWWZCZWwxVFd0NHR4QmRtSjRUN0xiTE52OGJGVW1UQURiRVA2Uktha2FWd244TzlNWWYwXzJMZlpIdw?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:06 GMT"
     },
     {
       "category": "Sport",
       "title": "Fußball heute: Übertragung der Spiele im Free-TV und Stream - RND.de",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYnp0SDlwYVJpTlVJVTBMRG11WEVMbkVwdXM2RFJyTmNMNnNKcWhMZngxTGlmaDNUUzRwY2dRZEQyZGpwai1td3d2d0FQeTd1UnJoMnZ5bGtEY0Y2VHhMY0ZyU05RRVRzVy1WZmZOUzFsQkFGOGt1dGtpQkJNb0JNYmJpa3JIeUl3cDNkeURfcXdQUndEQlN1RjcxcXVCZWRBVXNoOGNOTjFWZ3hjcTktQXpRY3lIOV9aTFhXcUNhYjgzWEpvZlRobGlDX09GUjhTODllYUw5LWlzb2tSQ054SG9zQXN0Mkto?oc=5",
-      "published": "Thu, 10 Dec 2026 07:52:56 GMT"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOHMxSTNmdzc1VjU5SzFPdUZmQWRmS01jNlVTT0dLRFdhUGpYQzRYQk96WUR1N1RpSE5CZ0ViTWpBY19kcE8xNTFkY3hMRV90LTBfZTFWWEkzbEt4UlBsaVF0cGQ1cVdJLUhuOFFteHZQSFNMV09wYVB5RWo4Tm5kRFhWV1JKSjRoS01OU3NYUm5mVUljTWFZQVRMX1Y3YnB0TnVPMUZKZ2YxZ3VDeHlBMXJOTjc5NEhlbnptVG1FTVRoeFJuN3A4bHZ6TllCS1dEZG85a1R3?oc=5",
+      "published": "Sun, 13 Dec 2026 10:04:48 GMT"
     },
     {
       "category": "Sport",
-      "title": "Fußball heute live im TV und LIVE-STREAM: BVB vs. FC Augsburg - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGxWWGotNWwwUUhoLWdKeVR0cXI2SDhkaWFmTHQwdWVFalFRellTRHM3VHE1MWNjQXdkV1V6TmsxbWt4V19uQlo3cjF6elh3WURWU3gxcTBRc1Z1VW5UWjQ5c3RDeXVlcktxZklHeWJ0QlB4M0wtSzFNQThOLV9PLTJSLVJVTHpKRnJkWTFhdlBtNVhsSnBFenJQVXBwdGpuSEZld0o4cFlXUjFaUkNRazQ4ZVpseUFaa002RlVQb2tsZw?oc=5",
-      "published": "Sat, 12 Dec 2026 10:58:41 GMT"
+      "title": "ARD, ZDF oder Eurosport: Wo läuft Ski alpin heute live? - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW40N1NZN3RldThUakpLbzlyOVRNLUk5VFJzRmFGNGJvWDhGQWM5UXdIN3RueU54RWthQTlOTENZWHFqSDJwWThuTE9tbXY0VmRoNUxkYk1WRVEwUnMzZkZwc0hRMGU3LTg4NlBXdnJIUlVGeHhVRlhHcHdvY0JCajVLY1dNWl9ZUThraXNxbWpjb1dEZm0zQy1wU3hiV1FGek9WU1lBNkpzbkxxTFFfOXBVRjJXdE54?oc=5",
+      "published": "Sun, 13 Dec 2026 06:07:25 GMT"
     },
     {
       "category": "Sport",
-      "title": "Wo läuft welcher Sport? Bundesliga, Formel 1, Darts und Co. im TV und Stream - Netzwelt",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFQVlkYlR1cklUVHJXRDJaTDBkdnNkV1BQNmJfcWVyYk55cjYtdmdQU1FPQUFrLUJER0l0cTI1RS1MYVM4OWFUSFdmTEdJUWJ2ZklfWVRCblpsRkZDWmlaQQ?oc=5",
-      "published": "Thu, 10 Dec 2026 17:04:00 GMT"
+      "title": "Deutschland gegen Frankreich heute im TV & Live-Stream: Handball-EM 2026 - Sport Bild",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdGM3MHlyVFhVakV2TGhKM1BBUk5OdFZyaUhhMHh4YjhHUHN2aFhVdFM1TzFWQ1VNN0F0VU5hYjN1aTk3YmhVXzE1T1I5cE5LVjVPSzBXMlJ2YWtCUWFNdllDSVpjZzVIWGl0SzRGQzdqUG1hek9MWUdTTkc2Y0piTGt3SmRXLVBTUnNzZ19QbmcyNTBSMHN0NzlCQlYyVmVXYUwyQzF2bEdKbS05SG43VmUzMG84emZYTWhILWZmTl9ENGJTaGhzMFFuM2lYdE41SFVDTA?oc=5",
+      "published": "Sun, 13 Dec 2026 06:06:36 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Darts-WM heute LIVE im Free-TV, Stream & Ticker mit Wenig, Anderson und van Veen - SPORT1",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOanowMC1WcVB5alQ4bDJ5cENKYVhxY2V3eXBGaEc2MFI1LUZkdUYtZk9BR0RBNVpFckljaXREQUI2eGwtMFhwa3NMVWY0SURtbVRidmR4VExEdzNSMGtQd21Vb3ltUmVIcGdqUlpfZmU4WlRTQlJrVV90SnFIei1tT2c2OFZtaVNfclI2eDZCVm1IOFQ0SUhNdXZxZkJIcVA0UDZrYklLUG5KRTBlSUZQaHU5MWpqZEM0NWhlU1dQQUdZNjJOejYwQWViUDd4eVhUckVWcGJKeG9UQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 16:48:43 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Crystal Palace vs Man Utd live: TV-Übertragung, Stream, Anstoß & Aufstellungen (Premier League) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSnJ0al9lSUtZaklVQ21RQ3VUMXRmS25CYWxtRDB2cmxtbnV2SUg0cVJyOUpVS1BuSGVOMUZqUlU1RWJlcHZzaGVOeHpMSF81Tk5qNDVtQm9zalFLZjNrTGdHbDREWTNPai1MUVJIMXJIQW03alQwNlpQZ0ZwcFVzbg?oc=5",
+      "published": "Sun, 13 Dec 2026 18:27:09 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Darts-WM 2027 HEUTE LIVE: Spielplan, Teilnehmer, Übertragung - Sky.de",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGQtMlYyTWtJeXBNTV92dUVqR3NDaVJwYWx0MnZvTVMxT1A5SnRaMXRWcGZSRUNFX0FSUnFHNTgycG9sblA5dkdBOHlMRHMwUmI3dHJNTGtZbnBNQXM1MHp5d3Z4enJ1SnRQMW1Zd1BKRTlqTFdZY28zS0ptSTNoQkJCeHFvMFdjX3Y0SWJnbWZfLXFvYThVaFhUdTNUSE5ydjVKa2RaQk5DSHRldUZGbHVzb29CVHFJQ2c?oc=5",
+      "published": "Sun, 13 Dec 2026 09:33:00 GMT"
     },
     {
       "category": "Sport",
@@ -93,21 +93,15 @@
     },
     {
       "category": "Sport",
-      "title": "Nations-League-Auslosung LIVE im TV und Stream - Sky.de",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckFMVFZyMnJlVzVlSVJMZDBmOXpLVmM5ZEt1MG5GT21fNjRmWVZWLTRpLXZJZFRoME9WdThUTTlUWVBBb3JYcEZyajZOc1ZsMC1YQ19qbzF6Q3ZyalVLc1FwWEsydXFFaVdScmZ2MEtWZ2wzeHBNb09lN1FpS21JX3IwQ0pJYlllQm90eVZnV0sxWG16YXNIZmJIaXVnVy1l?oc=5",
-      "published": "Thu, 10 Dec 2026 12:36:00 GMT"
+      "title": "Biathlon: Wo laufen die Massenstarts in Annecy heute live im TV und LIVE-STREAM? - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVnA3SmhoUV9oSUp4OEs5bWEwS3hsMllqeld1TUhtd1hlS3ZHZzFVTWtKN1FFWDUzSThWT2tQZ1BGZmRrbXFINlJWRmdGOXIxVFBVZjZpLWZwQnhrR3lKTkljREhaSUhBTkxlTldSb2txXzQtX0FfQmtheElSV1g5MVJPdnJwOWFlaXZZV1hYalNab1pBa1I2QTVmZTFFVXVCMGM4MFk2ODBrcnhEY2tpYlBjUGtCSnVyZlN4XzZXeWJqMEJjRVJWRTEwMA?oc=5",
+      "published": "Sun, 13 Dec 2026 07:02:44 GMT"
     },
     {
       "category": "Rennsport",
       "title": "Kimi Antonelli bekommt WM-Pokal: Die FIA-Gala aus Shanghai im Livestream - Motorsport-Total.com",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjdiNlFzblp6dG0zaDZxVlFydGxKbEEycE1ZbllXbWdxTk1LU2Y5TkQ5djRPYXk4OGQyaUtPV1I3MGtuVl9wX2hiR0ZoVG9uQ0FyN3MzWEp6emREYmhRNnNoLXJzZU03RlE2NnI1dTE3WDdKX0ZHR1lENjJPQlBDdG1Ca0NKN201Qk1oUWdOM2QwcWtfMmhIVEVhTlhiRnFNSFJ5WFNjbDNiUHpPWld0Q1VuSEJuOUJZanJpdWNRQVRNanU3Nmc?oc=5",
       "published": "Sat, 12 Dec 2026 05:12:04 GMT"
-    },
-    {
-      "category": "Rennsport",
-      "title": "GRT-Team verlässt Lamborghini nach 13 Jahren: Weg frei für Wechsel zu McLaren - Motorsport-Magazin.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORl85c21jSmw3OXVybzNPb0xtekhGcUlFR3dxY2dkNEliRDJwNjE1RTZRSzlIYzBuSVFKZy1aTFBIVVk4eXNZUnlldElyM1d3aF9HMmFfNDFOakpZRjh0c1hEN0dNWktwbWNDQ0JlVTgwOE9DaTdfY0NfUzFfSnA1V19oRTdYM1FvcHdvUmZDUnhKdzlyQWdrbzBvTDFURWsyOHJuaXhZR0laQ3E1cTNjZ29zZ2pWSzVBRDJDOGdNLWZwa1JONFdFQnJ3?oc=5",
-      "published": "Thu, 03 Dec 2026 13:49:00 GMT"
     },
     {
       "category": "Rennsport",
@@ -123,9 +117,21 @@
     },
     {
       "category": "Wintersport",
+      "title": "Wintersport heute live: Diese Weltcups laufen kostenlos im Free-TV und Stream - swp.de",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVRMOGlLR0ZjSzdZWkRWQ1k0WUx3SHgwVmxBZXlRNFgyMFctSDhKZWM4Q3UwU3MyMVA1ZGhHbUhmNS05b3pWaWNRQnhxXzRJNl9USGFQYUh2U3ZSOEJ3UXBlMjBkTVU1Q2gta0E1QmVqcEpJQktTMTk4M3RRSnpDeW1WM1diM2pEUzdtbkxzM0Q3ZlUwcl8xNUR3ZFZnTTFKOTRmSW1pbWkyXy1abmwtcF9taWx0Uk95eXBKZFp5Q3ZQUW8?oc=5",
+      "published": "Sun, 13 Dec 2026 12:59:09 GMT"
+    },
+    {
+      "category": "Wintersport",
       "title": "Diese Wintersport-Knaller laufen heute im Free-TV: Ski Alpin, Skispringen & Biathlon - Sport Bild",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaHVrcHFqM1YyNVlESE5mTjRRV1JhQ2o1SjFWZ1hDRkp5RnlhZ3U1T09zLU15dXpwY0REbDU3ZTZQc0ZFZVRRRXJzV29ic1lCWHVOdk1yWC1OcTVQejBTSFM0UDR1ZzFVbnRpVzJWTjZnUFRGU29yRENfWm5CcC00ejMydURCRC1vSHpnbmlsUlR4NFh0THFCcGgwQmZjQkE3WVdYY2h2MEstdHFRMUdveXd4RW9uV0RsODJhTDJobVZXek9TbGZ6WllQbldUZzZrVW9yclR5dU04U0dWcHVVaTdJZUxuX2c?oc=5",
       "published": "Sat, 12 Dec 2026 06:00:33 GMT"
+    },
+    {
+      "category": "Wintersport",
+      "title": "Wettbewerbe und Zeiten: So läuft der Wintersport am Sonntag in der Sportschau - sportschau.de",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWHBvY08zUkd5b09FajBIdXVXemhsb3J1dGJodkNDOGxLcXgxVWt5UkJIMjJQeDNFUzJKZEpqdkhoWHdJaDBBUk1HMzB3NThzaDZiSWI3V0s0WHFmQ25xMjd3VU5NQlhlb3JzaUhPd3ZOalA5Qk03MkdmdVMyakU0d1lGc2pSZmxjZXl2c29MS041T01yOUhvSGZya0JnaDZ5QXJoT1dWbHpIbUY3MUVWd0JlTG5aNmJ6VW1EQl9ZRW04clFETUMwWkVkQVlTTHpTOEYtM25zeEZDMDJDSzg1V2d3?oc=5",
+      "published": "Fri, 27 Nov 2026 14:55:28 GMT"
     },
     {
       "category": "Wintersport",
@@ -135,15 +141,9 @@
     },
     {
       "category": "Wintersport",
-      "title": "Wettbewerbe und Zeiten: So läuft der Wintersport ab Samstag in der Sportschau - sportschau.de",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWHBvY08zUkd5b09FajBIdXVXemhsb3J1dGJodkNDOGxLcXgxVWt5UkJIMjJQeDNFUzJKZEpqdkhoWHdJaDBBUk1HMzB3NThzaDZiSWI3V0s0WHFmQ25xMjd3VU5NQlhlb3JzaUhPd3ZOalA5Qk03MkdmdVMyakU0d1lGc2pSZmxjZXl2c29MS041T01yOUhvSGZya0JnaDZ5QXJoT1dWbHpIbUY3MUVWd0JlTG5aNmJ6VW1EQl9ZRW04clFETUMwWkVkQVlTTHpTOEYtM25zeEZDMDJDSzg1V2d3?oc=5",
-      "published": "Fri, 27 Nov 2026 14:55:28 GMT"
-    },
-    {
-      "category": "Wintersport",
-      "title": "Wintersport - Saison 2026/27: Biathlon, Skispringen, Ski Alpin - Livestream - ZDF",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVFwUzJBcjRIeWNTYWF1Um0wMWdxLUpwNUkwOTI3SnRkQmFrSEZPcmNTOV9LU2FXTHZ6b3psZDZ2TFQtcUMwUVNJQ0Y0eEtySHZ4LXI2b3NpMTg1Z0VsMlAxNllZeXIyQXROcENiWDdpck43RWxtWEJHbDRvdEtKbkJJQW5aUUFaOUlfVkI2Q05ob184dDY1RUVCdjZaYUx4cTBiZ00xc2VsUWNHS2M2SmtlTngwNUdsNVZB?oc=5",
-      "published": "Fri, 27 Nov 2026 09:17:31 GMT"
+      "title": "Ausgerechnet heute entfallen mehrere Sendungen und Filme – ARD stellt komplettes Programm auf den Kopf - Frankfurter Rundschau",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXhqNzg0SGxTZFp3cURLUWZqWXJwbFJQbXZoTElreTI3ZDk3eEQ5VkNxaDRyeFBQT0RYekFTLW1YZ3BWcVFLOWZOVlNGUnhBUktsWWtaeDBXSHNtUUxOZjZmOFZvZjFiMTlDWURTQ0VyTU40RER5SnMxcDQ2dXdEMGNhTDdqRmp3S2J2YlJSYnVNUjdidGJfdTl4YW9JcWpWODRKWGlZY05xZDB2cGc?oc=5",
+      "published": "Sat, 12 Dec 2026 12:10:46 GMT"
     },
     {
       "category": "Wintersport",
@@ -153,15 +153,9 @@
     },
     {
       "category": "Wintersport",
-      "title": "Olympia 2026 Zeitplan heute: Höhepunkte der Winterspiele am 14. Februar in Mailand und Cortina - FAZ",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN2xsdjBMbnRBUmROVTdMTDVoamEyMU5GQ0dXLUhmNUhSNG5UQVN6YkN4TWp4UWJ2S0t3QjVlSnh1NVRaZDJlc08xZk93TnllSkdOR3ZEdFNYTVVRWTkwY19CT2NHVjh1dFI0Zjh2NjBpR2VzXzZ1ckhNVWw5N0xiWlpCQzVIX25PaE5mQkRqTm9QZ0p0a01EcWFiX0FSUHdzdFdaNHRRQk9wa3c5WldaTzd4Z1Zfa0Z0NS1aRGhGMUp0VVc0S0YxdE04dlQ1bGR2LXBjOXNxUmdMQkpKanhMNzhrXzJXNTBEdTlPMkx4eGxBZFpSX0VuZVM3Mmw2V2pp?oc=5",
-      "published": "Sat, 14 Feb 2026 08:00:00 GMT"
-    },
-    {
-      "category": "Wintersport",
-      "title": "Olympische Winterspiele heute live: Zeitplan, TV-Übertragung und Livestream bei Olympia 2026 - swp.de",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSG9OZUhDMDQxZjBDTmNTZWpaWjNjZnZiU1RZNTU3eWJTMnpPVWhrSE9mRklHQlhnUFRnb2FBRTZiSEFIb3J4T2VfV0doYTRaUEJJOGlwNVJYZ0RaN0VTX1FKYWcyMzZxMGNDeUQ2cjNBLTY4OS1YckZhMTJ6blVxTUlmMnR3T01IN0YxR1NUa0tyR2VhY09HVm15NVB5b3dsQWpEUHI4ckNzOWtXYVptV2hra2V2X3BWbUI2X2d0LUdEektaV083Z2tLUm5sUzM2UjNfazI2OA?oc=5",
-      "published": "Wed, 11 Feb 2026 08:00:00 GMT"
+      "title": "Olympia 2026 Zeitplan heute: Höhepunkte der Winterspiele am 15. Februar in Mailand und Cortina - FAZ",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM1Qtak4zTGNEZzZBWGJXTTRjTWdNOVl6ZHVYenRaSEo2UTJIbmExcDF3TGc5M3FZRHlBVVpJLTFjUGtNUGRYVUZsaFQwM3hJeE1wY1NsTkR6cmpxQ0hqbHYybWFCRDJWTjV0Tm9pRUhtdG9hcHlON2VITWp3eGw3MGJVOHVKczVvWE9hdzA0R3JIRkt0MW5xb0ZpVFFPTjR0TUVsS0hadEozOXMtZDBXVGZjLVlJdGlwSFEtenhOTTlfTnlSc3hoX3E0NUR4N1dnV0Rna2JKUnM2UERiX1kycVd0VlNVX3NTSUZwNjVobFl2WkVPRG93Tk1lRUEyN0FV?oc=5",
+      "published": "Sun, 15 Feb 2026 08:00:00 GMT"
     },
     {
       "category": "Wintersport",
