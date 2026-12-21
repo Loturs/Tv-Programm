@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-20T11:02:01.708213+00:00",
-  "formula1": "ok 24",
+  "lastRun": "2026-12-21T13:26:44.834489+00:00",
+  "formula1": "failed HTTPError; last valid data retained",
   "youtube": "see updates.json",
   "discovery": "see discovery.json"
 }
