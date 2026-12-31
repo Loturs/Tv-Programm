@@ -1,59 +1,29 @@
 {
-  "updatedAt": "2026-12-30T13:03:37.690794+00:00",
+  "updatedAt": "2026-12-31T13:24:08.979465+00:00",
   "items": [
     {
-      "category": "TV",
-      "title": "Was läuft heute Abend im Fernsehen? TV-Programm um 20.15 Uhr (Mittwoch, 30.12.2026) - RND.de",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZHRZR0V6UXNQYkRzc0RMSUoyYmx1Z2M5anREc1ZKczNnNlo0ZFJBQTJrN1pCUkNOUWRDQVpHR05IRFJjNHo0TGg5OWlINGxvMW1IUU1LMWdhSU1DRGpDX3BodGppbzh2VjFVbm44WHZ4VjAxZE44d0NYZTlOZDFBeWtyclBoNDZEWDZqLWVvRG81SWhOSmRjc2F4Z01ucGlFVWxQendaNnd2MkxKcE9KSFlVT1ZGZ0w2SWhkeUxHV2pva2dJZWFJM09JcWRMbDNuS284ZQ?oc=5",
-      "published": "Wed, 30 Dec 2026 11:56:05 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "TV-Programm an Weihnachten 2026: Was läuft auf welchem Sender? - Ruhr Nachrichten",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcEc3RlJJbHZTNndFbnlEdW1GQWg0cTFaVlU1a2gxUjJ2allLRWpoRmozX01KeERmV1VKb0NoOHJxU24tOFF3Zjg3Z2hXQURPTTh2SHVIZjlCQmN1b1JESWp4cjlpZFl0SnY2dE1XMGJHdGVrXzExemNWWm9wUF9MMGtwR1RJV2UwOHdXX0V5UW9GWUpLb2NWMkt0WVBZREhmanlUdk1FMElsQl9WenFLYzgzV1JHZmpZQ0pYQm9Zd2NKTy1WNml1ZmtuY05KUjRwZjM0SA?oc=5",
-      "published": "Sat, 26 Dec 2026 06:40:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "TV-Programm am 2. Weihnachtsfeiertag 2026: Filme und Shows im Fernsehprogramm - Augsburger Allgemeine",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1F5SkJ2bjlrQlhqdDFaX3o2WEo5RUY4MkZ1VGV1V2lYMjVsSTZCaFdaYjlnRVlLVTlmUW5LeXJqWnloNmczSi1IRXY2RkdFdGx6NDhDWXV2eWFLcmVGbkg0WHpXRDlmSFRuOEJfdU5OMUV3blZla01IMHFmZXBRSC1mT081ZDFiLXItTWtVa2ZYWmtjSnRtZ3BrdFFYMlRoNTZLSFlMNkZBT3hfN3lkUDZqSzN3WkxIbUkzNUZ2cDM3TlBlaU9qVkMzOGcwbFpWWFAydVFn?oc=5",
-      "published": "Sat, 26 Dec 2026 17:07:41 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "\"Rosenheim-Cops\" und \"Bauer sucht Frau\" betroffen: Programmänderungen wegen Siegmund-Wahl - T-Online",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek5yYW15OTFDQ2NSaDh2SkxPZ2ZrWldCcU5FRDhoaGJyeDN5T1QwOGd3ekZJeGs0bnJpdzh4OWROYkhDTThrUzV4cUNmYzhEa0xOSm55Ry10UjhOdDhkbi0wN1FfN3psTTN6UTJkMU5HV1h3WW5RcWhLcENlWWdmS0RkS3dqeE5CdzV6RFZKVWdKMnpWdHdTaTlEWmxBMmNhTG5xM0I2ME5ESGZNRGU0Ni1LMlJ6RFRaN0tB?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "Aus aktuellem Anlass: ARD, ZDF & RTL ändern heute das Programm - Teltarif",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDQtNU5sOHZyaFdLYzB6SGtTRVNHcVdVUENkS3JpRzRFNFBuamUxcC0yYnhVb1pHME5UQjBXQVJZa09EVzVWNUx3Z2VMSVVBYjZNbnNvWDhhZUcyVmhzWnctQXp0a0dFM1daZFFZSWlNX01IeEVPOGw5dDNLdlYyUXQzQS1QcFQ0VHpHZ2UyU3h4V2RXVmlSQ3FiVFp6Tk0?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "ARD, ZDF oder RTL: Wo läuft Serbien - Deutschland live? - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVnQ3cENWU2RDdWR4OVlHV0o4em40Y1A0d1JqZkpsYml6cmNxcHhzNHUxYVFBeHlQZ0pjQ1dLQ3d2YWdzQk5WU3dvR3BOa2JqTnpFR2drNHZyZFZjQ3JhT0tEb215VDZCWTZHbjFrcC1NQ3ZqOG8wV3BJd0xSWTFJQ19obzNfTHducDhkbzdLTE10RzBTWnBSWnpUQUd4UGFDRVQteGpBUHNEVHJMTVJYREtfOFVVSTh1dl9lOTJGNkxKX0UyQmlIYXlhYjZDMmM?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "Massive Programmänderungen heute Abend: Was ändert sich bei ARD, RTL und Co.? - TV Movie",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUh2OWNuX3NJQWRMQlNfVDByX2R5QnU4MTFVMmt1SGV0dkdYSm1NNWx5ZUdGNnU5b2U1RTN5MjU5X25CNEQ0WWpPc2Q2MFF3QmRIb0ZyZzBTbUpKaVJKTVZtVnVlZF9XeTZIWnJPeFZTSWdyWGY0RWVXYmNTWllsa1RldUtvNDFTNUJmYmlNMnMxNm50UVZfVDdtaUhWQXVKbnNHcV9uYU9xUjY1bzJz?oc=5",
-      "published": "Mon, 07 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "category": "TV",
-      "title": "DFB-Pokal heute live bei ARD, ZDF, RTL oder nur Sky? Übertragung von FC Bayern, Schalke 04, VfB Stuttgart - SPOX",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOV3dVQ2FKQ0pad3lDR2xMQWZmWGRmeWYzdkpEUnl4NEh2cEh4X0ZlczU3WjBGQjZZZExCUGs2ZGhzOE5OS0x6anAtSzJQUkRRR1Y4Zm55dkl5REpaYm9yeDBET21NYnpFajQ4SEZORGFibVlRZV8wbi1NME5JU0tUazM2NDY0eWtXTmhpdTRibnlNaUZ2YmdyLUctaG16RzZUT2NGdEhCWnJBVkQ4Q2d6RmZVa2tLeWJoOEFnN2tiM1FkRk9ieC03bTdFRVhibUlPUkxoR3ZFTFBPMzNUNzJlQzRJVk0wbVVCNml6ZjB2ZVVpTktSZTNkdHR5ZUd1d0ptX1hEemtaU1RMbkdONkN3UXVCc1BSMzdZbXFhMTAtUnZOd1NiX1lKcTR2TE5sWDV5Uzl2UWhzTnBLSy1TeDRQbW16MWFual80Z1JYaHBJaExReWNKWnU5ZWF0ZjFDc09IV3R2b2JMeFdSbTFBTE5za0RSOHBjdw?oc=5",
-      "published": "Wed, 28 Oct 2026 07:00:00 GMT"
+      "category": "Sport",
+      "title": "Fußball heute live im TV und LIVE-STREAM: Die Übertragung am 26. Dezember - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUFSTFd6ZjQzM1VoUW9MZlJkbnR2ZjVFMkJYbTI1QWZJeHkyRV9wNTBvYzJrSWh0bGpOYWNEUTZMYUlNRG4wbTFCWmZEaGkyNzJzOWR5dWMxZDNuclhXNUFzSzgxXzhDM0hHb0lSUjRjcHhRWVBJVHl1V1VtaFhVRHphdG9Zd0NMblA4WklQdUVRNUppTEhyZGNHTnFoUFBCNU5pcXozRV9UWXhEVEY5Y3JJX0FSY1VjckFtNXRiQzhKbEdsY2ZrU0xfd3o?oc=5",
+      "published": "Sat, 26 Dec 2026 08:05:02 GMT"
     },
     {
       "category": "Sport",
       "title": "Darts-WM HEUTE LIVE: Spielplan, Ergebnisse & Übertragung - Sky.de",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEVkWlQzN3ZPUFRVN21XR0hNcHZpd1FXaVMzYmFvMTZaMGhEQlNRQkpMUEdWQ2VtSVJ5dnhZSVBQMk9uN1BRRnRwX3JtV000M04tRXNwalU5S0ZIWWRVTXNMQXc4QV8teE9qYzFCZDZTOTlIMEVZc0xwM2ZvVzZvVG1vUGd3OEthME00dFlBZlBLWFU0SVJDcWw2STdPalhkRTFlNDd2QnI5cEI1d2pyYXBZem95c0V0TGc?oc=5",
-      "published": "Wed, 30 Dec 2026 07:51:00 GMT"
+      "published": "Wed, 30 Dec 2026 20:35:00 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Darts-WM heute LIVE im Free-TV, Stream & Ticker mit Bunting und Humphries - SPORT1",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUmhmcTZLdWJYYUFLXzhxd1hDZkNXcW9nOTF5N1VSNmxfb0RTQUx6b1gwak94M2dqampUdWNvZWhlX0ZGV3ZQVzE0c2MxbHd5YmFkeHdDSXcwZnF1bXc1d1gwdHRYaWZIenh4QXg4R215YUp6REd0OFBpaTh0aFJXamtmY2dvYWp5YkI0TnpJY09QbmNfUjNTSkxzYUgtemxFQkU0RlgwMTJmT25jY19DYzM2dUk5V0wtTXNpTVN5ZU16eWpoVElWUDBLR1lzNlQtaUc4cDJn?oc=5",
+      "published": "Wed, 30 Dec 2026 16:44:19 GMT"
+    },
+    {
+      "category": "Sport",
+      "title": "Aston Villa gegen Liverpool heute live sehen: Wer überträgt das Spiel im TV und Livestream? - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpMQWptcWVRR0tOaWdiTHdQTWlxRU85Nnp6bkRSRTMyUV8zRDFOZi13VG1abkF0QnVTNTVaUF94cEFjZ0stVVRzbk1iWHVuRG5mY215dGdMQVlIbGtuUTFiRVdlcEcybnhjU2o1czk0UWt0Y3ZIMlo0cVBDTjJQWkp3RGpMX3RnOVFLT0hMZ3MxX25ZRWtzekZ4a1ZmRF9fVjd4OWU3a09qd1l6UmJfOGFRMUZ6cG1kcEliQ3BvUFZlUXM5TDV0V3ZCcl8yNk5BZlNyRC1pNUEydjFJSkE?oc=5",
+      "published": "Wed, 30 Dec 2026 19:19:56 GMT"
     },
     {
       "category": "Sport",
@@ -63,39 +33,21 @@
     },
     {
       "category": "Sport",
-      "title": "Fußball heute live im TV und LIVE-STREAM: Die Übertragung am 26. Dezember - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUFSTFd6ZjQzM1VoUW9MZlJkbnR2ZjVFMkJYbTI1QWZJeHkyRV9wNTBvYzJrSWh0bGpOYWNEUTZMYUlNRG4wbTFCWmZEaGkyNzJzOWR5dWMxZDNuclhXNUFzSzgxXzhDM0hHb0lSUjRjcHhRWVBJVHl1V1VtaFhVRHphdG9Zd0NMblA4WklQdUVRNUppTEhyZGNHTnFoUFBCNU5pcXozRV9UWXhEVEY5Y3JJX0FSY1VjckFtNXRiQzhKbEdsY2ZrU0xfd3o?oc=5",
-      "published": "Sat, 26 Dec 2026 08:05:02 GMT"
-    },
-    {
-      "category": "Sport",
-      "title": "Darts-WM heute LIVE im Free-TV, Stream & Ticker mit van Gerwen, Greaves und Littler - SPORT1",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0RkaHNPMkNUU01EZVlzNU9rM1NOaGx5QzdKQ0ZRb0pfbEMwck5LNDhNdHFpQW5qbGVUaU9iazJYUEtSelRMSVVUSHEwdk1FRVlCRHBCZjQ3bmxzRFRWS053dzIwOUsyZ2YzNFVxZmZiakcyVWVXWTE5TU1ZODFsUk9lNnlXSzJaNnVsazhGUXBGdG1JYmhxY09VaFhlMVE4Smp5dWdmUGt1VGxvemVueWk1QTUzeFY0SXItemtaR20tTUdFNUZXUTVReTNnTUtsYVE?oc=5",
-      "published": "Tue, 29 Dec 2026 16:54:19 GMT"
-    },
-    {
-      "category": "Sport",
-      "title": "Fußball heute: Übertragung der Spiele im Free-TV und Stream - RND.de",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFdfNUpXaUMwOWtNVzk5b1dKbmtXTUlkZEFUZ0w2Y1dneW5tN0o0VHhJMVBGQXpIX2M3TWZ1RDdDSFFGZEd3em5tYVVQa0t5THZ0bVUxNkFUZEZteDVNMEpwRGhBR0dVQ1VTTVZPUDJxcU90Qk42OUtFNHYyNE9DRXhaNjdGd0RwZ1BJc05scUIwblJjaWRaUldndmNpNW5wYTlBUlh5VExJRVNBZWFVYXBKc1VDSU94bUtHZmhjaERJTVVsLWgzVDNsQUhNM21hcjJkZEN3?oc=5",
-      "published": "Tue, 29 Dec 2026 06:32:21 GMT"
-    },
-    {
-      "category": "Sport",
       "title": "Sky oder Prime: Wer zeigt die NBA heute live im TV und Stream? - Basketball-World | News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1RJck9XTFZIMWdjWWlzM3BpSks0RHMtN2pCTTZhY2thRENyT1F5VWE1LTh0YndablM2bFl3NDFmNHFJZEZmeGJ5b1N6N2REQ2h4TDhIUUJIVE83dzFIdVFqUVpjSnc3U2FjNkl6MWxySWY4d3lYN1dLcEFIMnVVbHk2b0RpSkhRV1E3Mk1XVFYwS0FJc0Z4YmJVS3FyWGlNUnNhNjhoYVpkTThCRF9n?oc=5",
       "published": "Sun, 27 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Sport",
-      "title": "Diese Spiele werden heute live im Free-TV oder Stream übertragen - Sportbuzzer",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcHFjRTBVamo1SmlTN215azNZdTJfVVdhcW9FTDY2SHdzMGpUNk9TN3FNQXFNRWtXVVB1X0N4emVyWkxVY1ZERVV1T0lUc1YyQ3pUd2IyT3pUb2w1b09sR1dqZGJXazM0UnRNZFh6YjkxU2NZaGFsMWJOb0NlWFRmR290eHplbmM0LTNIeGRhSlItdU5JT2p6R1MxNGU1R3Bqb080cnQ5SndONXRLR1Jsd1hTVTRPTVJzV2x1S0FsRE5ycExtb3lITF9ZVF9TbDV5SjQ3TjZCREh2c3FtUW5uVDR3?oc=5",
-      "published": "Sun, 13 Dec 2026 08:00:00 GMT"
+      "title": "Fußball heute: Übertragung der Spiele im Free-TV und Stream - RND.de",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYnp0SDlwYVJpTlVJVTBMRG11WEVMbkVwdXM2RFJyTmNMNnNKcWhMZngxTGlmaDNUUzRwY2dRZEQyZGpwai1td3d2d0FQeTd1UnJoMnZ5bGtEY0Y2VHhMY0ZyU05RRVRzVy1WZmZOUzFsQkFGOGt1dGtpQkJNb0JNYmJpa3JIeUl3cDNkeURfcXdQUndEQlN1RjcxcXVCZWRBVXNoOGNOTjFWZ3hjcTktQXpRY3lIOV9aTFhXcUNhYjgzWEpvZlRobGlDX09GUjhTODllYUw5LWlzb2tSQ054SG9zQXN0Mkto?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Sport",
-      "title": "Oktagon 100 heute live: Wo läuft MMA mit Jotko vs. Muradov und wann ist der Hauptkampf? - SPOX",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNWlBvdFhhcjJFbjVxdm81MDQ3WE8yeHl0ckRZZTdkVTBfUDAteWRiWE9mb1pSS2JtQ1pQQ3AxcldBVFREaUhSYUdoTE5kNmJHRm5Ma2NLTndFYVVWWV9wX3BMQWdGeEY5djdFVEpfdVZsanNtTi1haE9KWXhORmxGUmlrX3ptSWNVcGM0dkJzQnFCQi1UY0RhR2djUU45RWx3UDhtR19uX1dSX242dzBnU3NBWnBFX08yamRXaklENUxRczdpZ2swUVh3bWR1NnJ0X1NLU3pLQkhRdzR1NEFHcGlfSkZpNmhrTUJkVTgxTzAzUHpvN055TXotY1ZZQ2lOUlNuVzV0YTA1TXMzWHJPMUVRSkgzMDRhZFpKaHlxaEVaZ1c1RmxLMndUdTA0dTJZRVN3Ui1rZTV2Y1Jf?oc=5",
-      "published": "Tue, 29 Dec 2026 08:00:00 GMT"
+      "title": "Diese Spiele werden heute live im Free-TV oder Stream übertragen - Sportbuzzer",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcHFjRTBVamo1SmlTN215azNZdTJfVVdhcW9FTDY2SHdzMGpUNk9TN3FNQXFNRWtXVVB1X0N4emVyWkxVY1ZERVV1T0lUc1YyQ3pUd2IyT3pUb2w1b09sR1dqZGJXazM0UnRNZFh6YjkxU2NZaGFsMWJOb0NlWFRmR290eHplbmM0LTNIeGRhSlItdU5JT2p6R1MxNGU1R3Bqb080cnQ5SndONXRLR1Jsd1hTVTRPTVJzV2x1S0FsRE5ycExtb3lITF9ZVF9TbDV5SjQ3TjZCREh2c3FtUW5uVDR3?oc=5",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Rennsport",
@@ -123,6 +75,12 @@
     },
     {
       "category": "Rennsport",
+      "title": "Audi benennt Kraftstoff-Partner für Formel-1-Projekt ab 2026 - Motorsport-Total.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXR3S3psZ1lkQWVqSlB0T0ExNGY4N1dfc1dYMlpkaVlwb3laeC1aSW03MTVHZEQzUl9QTENCZEJaMElJM1JpOUdrOHROdjJLMXY5aHplMW5sZXd2b3g5VDZmSHk3U1hlZHRwVDFFQ3RvOE9LU2dSRmRBTWpaYUk2bk1pX1A2cy1Tb2FLbVdWVWpBQmRrSkY3ODJTTWctTWw2M2V0MDNYaUtOTFNIa0lyVExQUHhUTjQw?oc=5",
+      "published": "Mon, 15 Jul 2024 07:00:00 GMT"
+    },
+    {
+      "category": "Rennsport",
       "title": "Wie schnell ist ein Formel-1-Auto? Motorsport-Topspeeds im Vergleich! - Motorsport-Total.com",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHFNQmM0Tlg0clQ4U1loSU5PbXJuamJIVy0wV0xUUzdGN2pBenRiRTY3a2YxZ1J1VXVzZ0xvUzR6dDdCa0MxaHZlMFl4dGVUY1BzTWMxQzFzeFY4WjFGNUtva3MtaGw1WE1XY00ybWljdFNsNzNkRTRxamJhWmw3S00zdWZKRVJtLU1yY0V3Zi1CVV9hZUcxWkwyRm1JT3hTdjktU2kxRjdIQWkwcFJzSm1Wc1NQNnNuUlVrdTRmamk?oc=5",
       "published": "Thu, 13 Oct 2022 07:00:00 GMT"
@@ -137,7 +95,7 @@
       "category": "Wintersport",
       "title": "Wettbewerbe und Zeiten: So läuft der Wintersport ab Mittwoch in der Sportschau - sportschau.de",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2c1SGp0RWp0TXM3bExUaHl3ekZLNUs5T1p0U0JxYnlNRDJuLWU4NTJaa2J2VldSbk9ONEhKVWw1bm1qTVFoRGxuUU9jclA1Nl91UjF3clZUVzU4VnVoNW1mOFA3R0RHUzZtbF9ocFVVbnZuSC1WdG5PU21NQ0Fwdkkxc1RRdnBKMWJ6TVBObnotaWlEZDdKN0VaMTZzc2Mwc0tZM0ZaWFNlb0EyTDlXSFlBMXBwdXQ2dU1IQ1BBOEtmQk9XcU80WmpCc0NtekJuak9pdlpQM25fME9hU1U0?oc=5",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+      "published": "Tue, 29 Dec 2026 16:12:52 GMT"
     },
     {
       "category": "Wintersport",
