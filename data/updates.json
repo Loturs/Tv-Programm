@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2027-01-01T13:53:07.633213+00:00",
+  "updatedAt": "2027-01-02T12:33:28.984233+00:00",
   "youtube": [
+    {
+      "title": "GRAND THEFT AUTO VI #44 🌴 Neue Hood, neuer Look, neuer Anwalt",
+      "published": "2027-01-01T18:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=nM7veBUy6PU",
+      "channel": "Gronkh",
+      "category": "Gaming"
+    },
     {
       "title": "#16 (Finale): Die letzte Variable ✦ Let's Play The Alters - Last Variable (DLC) ✦ Live-Aufz. / Blind",
       "published": "2027-01-01T10:51:31+00:00",
@@ -62,20 +69,6 @@
       "published": "2026-12-26T16:40:36+00:00",
       "url": "https://www.youtube.com/watch?v=gl7vEgcm9UQ",
       "channel": "Steinwallen Uncut",
-      "category": "Gaming"
-    },
-    {
-      "title": "GRAND THEFT AUTO VI #37 🌴 Schädse suchen mit Schadsiiii",
-      "published": "2026-12-25T18:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=tc9o9ABqmwk",
-      "channel": "Gronkh",
-      "category": "Gaming"
-    },
-    {
-      "title": "Ich habe dieses Spiel LIEBEN gelernt! | Hunger",
-      "published": "2026-12-25T16:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=fvnaGnecDCc",
-      "channel": "HandOfUncut",
       "category": "Gaming"
     }
   ],
